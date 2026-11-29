@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-27T17:23:46+05:30",
+  "generatedAt": "2026-11-29T14:46:03+05:30",
   "ipos": [
     {
       "id": "a-j-packaging",
@@ -36,11 +36,11 @@
       "minInvestment": 14625.0,
       "segment": "Mainboard",
       "status": "Upcoming",
-      "confidence": "high",
+      "confidence": "medium",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "7d8bec3df9e9f9326b1b3a1bc75b28b47a01799d0dff995cf09a60b2f56bbff6"
+  "contentHash": "ec330d98985ffa26de3623a883fcf86d1a7adc0236b0dbc7e6fb19be0bcfebe6"
 }

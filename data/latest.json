@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T19:47:38+05:30",
+  "generatedAt": "2026-12-02T20:49:27+05:30",
   "ipos": [
     {
       "id": "encube-ethicals",
@@ -9,7 +9,7 @@
       "lotSize": 22,
       "minInvestment": 14454.0,
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "confidence": "medium",
       "subscription": {},
       "trackers": [],
@@ -21,7 +21,7 @@
       "priceMax": 172.0,
       "lotSize": 87,
       "minInvestment": 14964.0,
-      "overallSubscription": 9.68,
+      "overallSubscription": 31.38,
       "segment": "Mainboard",
       "status": "Open",
       "confidence": "high",
@@ -35,13 +35,14 @@
       "priceMax": 65.0,
       "lotSize": 225,
       "minInvestment": 14625.0,
+      "overallSubscription": 8.12,
       "segment": "Mainboard",
       "status": "Open",
-      "confidence": "medium",
+      "confidence": "high",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "2097a6cee8af87e9986b4a9dddfcd32f64082a975ed8e367bfef4fd860f1cd03"
+  "contentHash": "ae660745154ebc9c3ab4c8457a3a6d8595f9a385c75fa911775f34426edcaff6"
 }

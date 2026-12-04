@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T20:49:27+05:30",
+  "generatedAt": "2026-12-04T08:16:12+05:30",
   "ipos": [
     {
       "id": "encube-ethicals",
@@ -8,6 +8,7 @@
       "priceMax": 657.0,
       "lotSize": 22,
       "minInvestment": 14454.0,
+      "overallSubscription": 0.77,
       "segment": "Mainboard",
       "status": "Open",
       "confidence": "medium",
@@ -16,15 +17,12 @@
       "history": []
     },
     {
-      "id": "matangi-rubber",
-      "name": "Matangi Rubber",
-      "priceMax": 172.0,
-      "lotSize": 87,
-      "minInvestment": 14964.0,
-      "overallSubscription": 31.38,
+      "id": "gujarat-victory-forging",
+      "name": "Gujarat Victory Forging",
+      "priceMax": 152.0,
       "segment": "Mainboard",
-      "status": "Open",
-      "confidence": "high",
+      "status": "Upcoming",
+      "confidence": "medium",
       "subscription": {},
       "trackers": [],
       "history": []
@@ -35,7 +33,7 @@
       "priceMax": 65.0,
       "lotSize": 225,
       "minInvestment": 14625.0,
-      "overallSubscription": 8.12,
+      "overallSubscription": 31.21,
       "segment": "Mainboard",
       "status": "Open",
       "confidence": "high",
@@ -44,5 +42,5 @@
       "history": []
     }
   ],
-  "contentHash": "ae660745154ebc9c3ab4c8457a3a6d8595f9a385c75fa911775f34426edcaff6"
+  "contentHash": "1b1c67ed501bbb257295de97506fef8e4ac55a7c7799c420d354aecbe118dea4"
 }

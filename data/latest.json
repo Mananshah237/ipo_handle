@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T08:16:12+05:30",
+  "generatedAt": "2026-12-04T18:46:30+05:30",
   "ipos": [
     {
       "id": "encube-ethicals",
@@ -8,7 +8,7 @@
       "priceMax": 657.0,
       "lotSize": 22,
       "minInvestment": 14454.0,
-      "overallSubscription": 0.77,
+      "overallSubscription": 2.35,
       "segment": "Mainboard",
       "status": "Open",
       "confidence": "medium",
@@ -20,6 +20,8 @@
       "id": "gujarat-victory-forging",
       "name": "Gujarat Victory Forging",
       "priceMax": 152.0,
+      "lotSize": 98,
+      "minInvestment": 14896.0,
       "segment": "Mainboard",
       "status": "Upcoming",
       "confidence": "medium",
@@ -28,19 +30,16 @@
       "history": []
     },
     {
-      "id": "monomark-engineering",
-      "name": "Monomark Engineering",
-      "priceMax": 65.0,
-      "lotSize": 225,
-      "minInvestment": 14625.0,
-      "overallSubscription": 31.21,
+      "id": "mehta-hitech",
+      "name": "Mehta Hitech",
+      "priceMax": 240.0,
       "segment": "Mainboard",
-      "status": "Open",
-      "confidence": "high",
+      "status": "Upcoming",
+      "confidence": "medium",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "1b1c67ed501bbb257295de97506fef8e4ac55a7c7799c420d354aecbe118dea4"
+  "contentHash": "e8fb370595059df566ef3945c3e62388bf1e5eedefb7d7ed7cb41b49f7eb135e"
 }

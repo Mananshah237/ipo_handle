@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:46:30+05:30",
+  "generatedAt": "2026-12-05T15:16:20+05:30",
   "ipos": [
     {
       "id": "encube-ethicals",
@@ -11,7 +11,7 @@
       "overallSubscription": 2.35,
       "segment": "Mainboard",
       "status": "Open",
-      "confidence": "medium",
+      "confidence": "high",
       "subscription": {},
       "trackers": [],
       "history": []
@@ -35,11 +35,11 @@
       "priceMax": 240.0,
       "segment": "Mainboard",
       "status": "Upcoming",
-      "confidence": "medium",
+      "confidence": "high",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "e8fb370595059df566ef3945c3e62388bf1e5eedefb7d7ed7cb41b49f7eb135e"
+  "contentHash": "5de37e51ca1e12ece3748881f59f1e21bd3199fec9875fe37f3c5854090c8042"
 }

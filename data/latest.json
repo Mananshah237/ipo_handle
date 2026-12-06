@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T15:16:20+05:30",
+  "generatedAt": "2026-12-06T15:16:45+05:30",
   "ipos": [
     {
       "id": "encube-ethicals",
@@ -24,7 +24,7 @@
       "minInvestment": 14896.0,
       "segment": "Mainboard",
       "status": "Upcoming",
-      "confidence": "medium",
+      "confidence": "high",
       "subscription": {},
       "trackers": [],
       "history": []
@@ -41,5 +41,5 @@
       "history": []
     }
   ],
-  "contentHash": "5de37e51ca1e12ece3748881f59f1e21bd3199fec9875fe37f3c5854090c8042"
+  "contentHash": "033a62b4b92918ef555dfc4a15efb31e19c369f7de7479256a1883ed939bb3f7"
 }

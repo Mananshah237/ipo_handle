@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T00:37:57+05:30",
+  "generatedAt": "2026-12-07T16:45:56+05:30",
   "ipos": [
     {
       "id": "encube-ethicals",
@@ -8,21 +8,7 @@
       "priceMax": 657.0,
       "lotSize": 22,
       "minInvestment": 14454.0,
-      "overallSubscription": 2.35,
-      "segment": "Mainboard",
-      "status": "Open",
-      "confidence": "high",
-      "subscription": {},
-      "trackers": [],
-      "history": []
-    },
-    {
-      "id": "gujarat-victory-forging",
-      "name": "Gujarat Victory Forging",
-      "priceMax": 152.0,
-      "lotSize": 98,
-      "minInvestment": 14896.0,
-      "overallSubscription": 0.0,
+      "overallSubscription": 85.86,
       "segment": "Mainboard",
       "status": "Open",
       "confidence": "high",
@@ -40,7 +26,21 @@
       "subscription": {},
       "trackers": [],
       "history": []
+    },
+    {
+      "id": "yogiraj-powertech",
+      "name": "Yogiraj Powertech",
+      "priceMax": 81.0,
+      "lotSize": 1600,
+      "minInvestment": 259200.0,
+      "overallSubscription": 0.04,
+      "segment": "SME",
+      "status": "Open",
+      "confidence": "medium",
+      "subscription": {},
+      "trackers": [],
+      "history": []
     }
   ],
-  "contentHash": "0cad01eb1223d4381df7985059c5e21dde8e9915bc1eaf08a8241a477ca00070"
+  "contentHash": "38e3fff32e988c1e4e86cd91f58d57c441b28878334b9c27f540c6eaaf51ebc7"
 }

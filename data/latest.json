@@ -1,16 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T16:45:56+05:30",
+  "generatedAt": "2026-12-08T00:38:07+05:30",
   "ipos": [
     {
-      "id": "encube-ethicals",
-      "name": "Encube Ethicals",
-      "priceMax": 657.0,
-      "lotSize": 22,
-      "minInvestment": 14454.0,
-      "overallSubscription": 85.86,
+      "id": "lalbaba-engineering",
+      "name": "Lalbaba Engineering",
+      "priceMax": 422.0,
       "segment": "Mainboard",
-      "status": "Open",
+      "status": "Upcoming",
       "confidence": "high",
       "subscription": {},
       "trackers": [],
@@ -20,8 +17,9 @@
       "id": "mehta-hitech",
       "name": "Mehta Hitech",
       "priceMax": 240.0,
+      "overallSubscription": 0.0,
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "confidence": "high",
       "subscription": {},
       "trackers": [],
@@ -33,7 +31,7 @@
       "priceMax": 81.0,
       "lotSize": 1600,
       "minInvestment": 259200.0,
-      "overallSubscription": 0.04,
+      "overallSubscription": 0.05,
       "segment": "SME",
       "status": "Open",
       "confidence": "medium",
@@ -42,5 +40,5 @@
       "history": []
     }
   ],
-  "contentHash": "38e3fff32e988c1e4e86cd91f58d57c441b28878334b9c27f540c6eaaf51ebc7"
+  "contentHash": "dd1161593001de3d09d08ab9399189234721cc3695529494e7b670ff89f08b60"
 }

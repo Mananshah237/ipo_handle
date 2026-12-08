@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T00:38:07+05:30",
+  "generatedAt": "2026-12-08T17:45:57+05:30",
   "ipos": [
     {
-      "id": "lalbaba-engineering",
-      "name": "Lalbaba Engineering",
-      "priceMax": 422.0,
+      "id": "atomberg-technologies-ltd",
+      "name": "Atomberg Technologies",
+      "priceMax": 127.0,
       "segment": "Mainboard",
       "status": "Upcoming",
-      "confidence": "high",
+      "confidence": "low",
       "subscription": {},
       "trackers": [],
       "history": []
@@ -17,10 +17,12 @@
       "id": "mehta-hitech",
       "name": "Mehta Hitech",
       "priceMax": 240.0,
-      "overallSubscription": 0.0,
+      "lotSize": 60,
+      "minInvestment": 14400.0,
+      "overallSubscription": 1.31,
       "segment": "Mainboard",
       "status": "Open",
-      "confidence": "high",
+      "confidence": "medium",
       "subscription": {},
       "trackers": [],
       "history": []
@@ -31,14 +33,14 @@
       "priceMax": 81.0,
       "lotSize": 1600,
       "minInvestment": 259200.0,
-      "overallSubscription": 0.05,
+      "overallSubscription": 0.4,
       "segment": "SME",
       "status": "Open",
-      "confidence": "medium",
+      "confidence": "low",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "dd1161593001de3d09d08ab9399189234721cc3695529494e7b670ff89f08b60"
+  "contentHash": "274e1fcae214009652c6d1326fb35657afa915fb72b8cf75e10528b62f1ae324"
 }

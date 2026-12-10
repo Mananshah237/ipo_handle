@@ -1,11 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T20:16:53+05:30",
+  "generatedAt": "2026-12-10T20:46:04+05:30",
   "ipos": [
     {
       "id": "atomberg-technologies-ltd",
       "name": "Atomberg Technologies",
       "priceMax": 127.0,
+      "lotSize": 118,
+      "minInvestment": 14986.0,
       "segment": "Mainboard",
       "status": "Upcoming",
       "confidence": "medium",
@@ -17,27 +19,30 @@
       "id": "lalbaba-engineering",
       "name": "Lalbaba Engineering",
       "priceMax": 422.0,
+      "lotSize": 35,
+      "minInvestment": 14770.0,
+      "overallSubscription": 0.39,
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "confidence": "medium",
       "subscription": {},
       "trackers": [],
       "history": []
     },
     {
-      "id": "mehta-hitech",
-      "name": "Mehta Hitech",
-      "priceMax": 240.0,
-      "lotSize": 60,
-      "minInvestment": 14400.0,
-      "overallSubscription": 5.81,
-      "segment": "Mainboard",
+      "id": "sobo-films-holdings",
+      "name": "Sobo Films Holdings",
+      "priceMax": 81.0,
+      "lotSize": 1600,
+      "minInvestment": 129600.0,
+      "overallSubscription": 0.24,
+      "segment": "SME",
       "status": "Open",
-      "confidence": "high",
+      "confidence": "medium",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "536f8a3400e2920f962211817a0a66e4c689a98edd0a0ab579529fe4807ff398"
+  "contentHash": "4eb7fbe847ef945e88f3fcf99017985c5d6a42bf163e3d63c5e17c333737c691"
 }

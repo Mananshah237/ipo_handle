@@ -1,0 +1,166 @@
+{
+ "generated_at": "2026-12-10T22:39:29+05:30",
+ "updated_at": "2026-12-10T22:39:29+05:30",
+ "source": "https://gmptoday.in",
+ "docs": "https://gmptoday.in/api/",
+ "license": "CC-BY-4.0",
+ "attribution": "Data from gmptoday.in (https://gmptoday.in)",
+ "sample": true,
+ "n_ipos_in_sample": 3,
+ "n_ipos_tracked": 26,
+ "full_data": "https://gmptoday.in",
+ "trackers": [
+  {
+   "key": "ipowatch",
+   "name": "IPO Watch",
+   "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+   "responded": true
+  },
+  {
+   "key": "investorgain",
+   "name": "InvestorGain",
+   "url": "https://webnodejs.investorgain.com/cloud/v2/report/data-read/331/1/8/2026/2026/0/all?search=",
+   "responded": true
+  },
+  {
+   "key": "gmpwatch",
+   "name": "GMP Watch",
+   "url": "https://www.gmpwatch.in/",
+   "responded": true
+  },
+  {
+   "key": "ipoji",
+   "name": "IPO Ji",
+   "url": "https://www.ipoji.com/ipo-gmp",
+   "responded": false
+  },
+  {
+   "key": "chanakya",
+   "name": "Chanakya Ni Pothi",
+   "url": "https://www.chanakyanipothi.com/ipo-gmp-today",
+   "responded": false
+  },
+  {
+   "key": "ipoindex",
+   "name": "IPO Index",
+   "url": "https://ipoindex.in/",
+   "responded": true
+  },
+  {
+   "key": "ipomarket",
+   "name": "IPO Market",
+   "url": "https://www.ipomarket.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipo360",
+   "name": "IPO 360",
+   "url": "https://www.ipo360.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipotrack",
+   "name": "IPO Track",
+   "url": "https://ipotrack.in/",
+   "responded": true
+  },
+  {
+   "key": "indiaipo",
+   "name": "India IPO",
+   "url": "https://www.indiaipo.in/",
+   "responded": true
+  },
+  {
+   "key": "niftytrader",
+   "name": "NiftyTrader",
+   "url": "https://www.niftytrader.in/ipo/gmp",
+   "responded": true
+  },
+  {
+   "key": "finowings",
+   "name": "Finowings",
+   "url": "https://www.finowings.com/IPO/live-ipo-gmp.php",
+   "responded": false
+  },
+  {
+   "key": "iposathi",
+   "name": "IPO Sathi",
+   "url": "https://www.iposathi.com/ipo/gmp",
+   "responded": false
+  }
+ ],
+ "ipos": [
+  {
+   "name": "Atomberg Technologies",
+   "slug": "atomberg-technologies-ltd",
+   "url": "https://gmptoday.in/ipo/atomberg-technologies-ltd/",
+   "type": "Mainboard",
+   "status": "Open",
+   "bidding": "11\u201315 Dec",
+   "open_date": "2026-12-11",
+   "close_date": "2026-12-15",
+   "allotment_date": "16 Dec",
+   "listing_date": null,
+   "price_band": 127.0,
+   "lot_size": 118,
+   "min_investment": 14986.0,
+   "issue_size": "\u20b91,329.57 Cr",
+   "gmp_median": 34.0,
+   "gmp_min": 25.0,
+   "gmp_max": 41.0,
+   "gmp_sources": 8,
+   "confidence": "medium",
+   "score": 45,
+   "est_listing_gain_pct": 26.77,
+   "subscription": null
+  },
+  {
+   "name": "Lalbaba Engineering",
+   "slug": "lalbaba-engineering",
+   "url": "https://gmptoday.in/ipo/lalbaba-engineering/",
+   "type": "Mainboard",
+   "status": "Open",
+   "bidding": "10\u201314 Dec",
+   "open_date": "2026-12-10",
+   "close_date": "2026-12-14",
+   "allotment_date": "15 Dec",
+   "listing_date": "17 Dec",
+   "price_band": 422.0,
+   "lot_size": 35,
+   "min_investment": 14770.0,
+   "issue_size": "\u20b9967 Cr",
+   "gmp_median": 72.0,
+   "gmp_min": 56.0,
+   "gmp_max": 84.0,
+   "gmp_sources": 8,
+   "confidence": "medium",
+   "score": 55,
+   "est_listing_gain_pct": 17.06,
+   "subscription": 0.39
+  },
+  {
+   "name": "OYO",
+   "slug": "oyo",
+   "url": "https://gmptoday.in/ipo/oyo/",
+   "type": "Mainboard",
+   "status": "Open",
+   "bidding": "11\u201315 Dec",
+   "open_date": "2026-12-11",
+   "close_date": "2026-12-15",
+   "allotment_date": "16 Dec",
+   "listing_date": null,
+   "price_band": 13.0,
+   "lot_size": 1153,
+   "min_investment": 14989.0,
+   "issue_size": "\u20b93,350",
+   "gmp_median": 1.0,
+   "gmp_min": 0.2,
+   "gmp_max": 60.0,
+   "gmp_sources": 8,
+   "confidence": "medium",
+   "score": 51,
+   "est_listing_gain_pct": 7.69,
+   "subscription": null
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T20:46:04+05:30",
+  "generatedAt": "2026-12-10T22:39:29+05:30",
   "ipos": [
     {
       "id": "atomberg-technologies-ltd",
@@ -9,7 +9,7 @@
       "lotSize": 118,
       "minInvestment": 14986.0,
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "confidence": "medium",
       "subscription": {},
       "trackers": [],
@@ -30,13 +30,12 @@
       "history": []
     },
     {
-      "id": "sobo-films-holdings",
-      "name": "Sobo Films Holdings",
-      "priceMax": 81.0,
-      "lotSize": 1600,
-      "minInvestment": 129600.0,
-      "overallSubscription": 0.24,
-      "segment": "SME",
+      "id": "oyo",
+      "name": "OYO",
+      "priceMax": 13.0,
+      "lotSize": 1153,
+      "minInvestment": 14989.0,
+      "segment": "Mainboard",
       "status": "Open",
       "confidence": "medium",
       "subscription": {},
@@ -44,5 +43,5 @@
       "history": []
     }
   ],
-  "contentHash": "4eb7fbe847ef945e88f3fcf99017985c5d6a42bf163e3d63c5e17c333737c691"
+  "contentHash": "536caba4d2bd53b9501b1e0f173f178e39bb0a00f856e45d26bec745ddf54395"
 }

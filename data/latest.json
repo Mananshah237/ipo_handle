@@ -16,15 +16,14 @@
       "history": []
     },
     {
-      "id": "lalbaba-engineering",
-      "name": "Lalbaba Engineering",
-      "priceMax": 422.0,
-      "lotSize": 35,
-      "minInvestment": 14770.0,
-      "overallSubscription": 0.39,
-      "segment": "Mainboard",
+      "id": "govindah-nutrition-ltd",
+      "name": "Govindah Nutrition",
+      "priceMax": 178.0,
+      "lotSize": 800,
+      "minInvestment": 142400.0,
+      "segment": "SME",
       "status": "Open",
-      "confidence": "medium",
+      "confidence": "low",
       "subscription": {},
       "trackers": [],
       "history": []
@@ -43,5 +42,5 @@
       "history": []
     }
   ],
-  "contentHash": "536caba4d2bd53b9501b1e0f173f178e39bb0a00f856e45d26bec745ddf54395"
+  "contentHash": "a9da60d689e1efa0cd55475d5bc990200b911ca45699ce518fb4ff1330066a1d"
 }

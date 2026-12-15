@@ -1,46 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:39:29+05:30",
+  "generatedAt": "2026-12-16T00:37:26+05:30",
   "ipos": [
     {
-      "id": "atomberg-technologies-ltd",
-      "name": "Atomberg Technologies",
-      "priceMax": 127.0,
-      "lotSize": 118,
-      "minInvestment": 14986.0,
+      "id": "anjali-labtech",
+      "name": "Anjali Labtech",
+      "priceMax": 539.0,
       "segment": "Mainboard",
-      "status": "Open",
-      "confidence": "medium",
-      "subscription": {},
-      "trackers": [],
-      "history": []
-    },
-    {
-      "id": "govindah-nutrition-ltd",
-      "name": "Govindah Nutrition",
-      "priceMax": 178.0,
-      "lotSize": 800,
-      "minInvestment": 142400.0,
-      "segment": "SME",
-      "status": "Open",
+      "status": "Upcoming",
       "confidence": "low",
       "subscription": {},
       "trackers": [],
       "history": []
     },
     {
-      "id": "oyo",
-      "name": "OYO",
-      "priceMax": 13.0,
-      "lotSize": 1153,
-      "minInvestment": 14989.0,
+      "id": "carlsberg-india",
+      "name": "Carlsberg India",
+      "priceMax": 425.0,
       "segment": "Mainboard",
-      "status": "Open",
+      "status": "Upcoming",
       "confidence": "medium",
+      "subscription": {},
+      "trackers": [],
+      "history": []
+    },
+    {
+      "id": "dasra-healthcare-ltd",
+      "name": "Dasra Healthcare",
+      "priceMax": 194.0,
+      "lotSize": 600,
+      "minInvestment": 232800.0,
+      "overallSubscription": 0.35,
+      "segment": "SME",
+      "status": "Open",
+      "confidence": "high",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "a9da60d689e1efa0cd55475d5bc990200b911ca45699ce518fb4ff1330066a1d"
+  "contentHash": "ac8bfd96d3bf52294c5e285070ce9551aa1b68595a7dfaf9b137eb19f06ea061"
 }

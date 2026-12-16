@@ -1,0 +1,166 @@
+{
+ "generated_at": "2026-12-16T08:16:33+05:30",
+ "updated_at": "2026-12-16T08:16:33+05:30",
+ "source": "https://gmptoday.in",
+ "docs": "https://gmptoday.in/api/",
+ "license": "CC-BY-4.0",
+ "attribution": "Data from gmptoday.in (https://gmptoday.in)",
+ "sample": true,
+ "n_ipos_in_sample": 3,
+ "n_ipos_tracked": 31,
+ "full_data": "https://gmptoday.in",
+ "trackers": [
+  {
+   "key": "ipowatch",
+   "name": "IPO Watch",
+   "url": "https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/",
+   "responded": true
+  },
+  {
+   "key": "investorgain",
+   "name": "InvestorGain",
+   "url": "https://webnodejs.investorgain.com/cloud/v2/report/data-read/331/1/8/2026/2026/0/all?search=",
+   "responded": true
+  },
+  {
+   "key": "gmpwatch",
+   "name": "GMP Watch",
+   "url": "https://www.gmpwatch.in/",
+   "responded": true
+  },
+  {
+   "key": "ipoji",
+   "name": "IPO Ji",
+   "url": "https://www.ipoji.com/ipo-gmp",
+   "responded": false
+  },
+  {
+   "key": "chanakya",
+   "name": "Chanakya Ni Pothi",
+   "url": "https://www.chanakyanipothi.com/ipo-gmp-today",
+   "responded": true
+  },
+  {
+   "key": "ipoindex",
+   "name": "IPO Index",
+   "url": "https://ipoindex.in/",
+   "responded": true
+  },
+  {
+   "key": "ipomarket",
+   "name": "IPO Market",
+   "url": "https://www.ipomarket.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipo360",
+   "name": "IPO 360",
+   "url": "https://www.ipo360.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipotrack",
+   "name": "IPO Track",
+   "url": "https://ipotrack.in/",
+   "responded": true
+  },
+  {
+   "key": "indiaipo",
+   "name": "India IPO",
+   "url": "https://www.indiaipo.in/",
+   "responded": true
+  },
+  {
+   "key": "niftytrader",
+   "name": "NiftyTrader",
+   "url": "https://www.niftytrader.in/ipo/gmp",
+   "responded": false
+  },
+  {
+   "key": "finowings",
+   "name": "Finowings",
+   "url": "https://www.finowings.com/IPO/live-ipo-gmp.php",
+   "responded": false
+  },
+  {
+   "key": "iposathi",
+   "name": "IPO Sathi",
+   "url": "https://www.iposathi.com/ipo/gmp",
+   "responded": false
+  }
+ ],
+ "ipos": [
+  {
+   "name": "Anjali Labtech",
+   "slug": "anjali-labtech",
+   "url": "https://gmptoday.in/ipo/anjali-labtech/",
+   "type": "Mainboard",
+   "status": "Upcoming",
+   "bidding": "18\u201322 Dec",
+   "open_date": "2026-12-18",
+   "close_date": "2026-12-22",
+   "allotment_date": null,
+   "listing_date": null,
+   "price_band": 539.0,
+   "lot_size": null,
+   "min_investment": null,
+   "issue_size": null,
+   "gmp_median": 290.0,
+   "gmp_min": 0.0,
+   "gmp_max": 295.0,
+   "gmp_sources": 7,
+   "confidence": "low",
+   "score": 30,
+   "est_listing_gain_pct": 53.8,
+   "subscription": null
+  },
+  {
+   "name": "Carlsberg India",
+   "slug": "carlsberg-india",
+   "url": "https://gmptoday.in/ipo/carlsberg-india/",
+   "type": "Mainboard",
+   "status": "Upcoming",
+   "bidding": "17\u201321 Dec",
+   "open_date": "2026-12-17",
+   "close_date": "2026-12-21",
+   "allotment_date": null,
+   "listing_date": null,
+   "price_band": 425.0,
+   "lot_size": null,
+   "min_investment": null,
+   "issue_size": null,
+   "gmp_median": 100.5,
+   "gmp_min": 99.0,
+   "gmp_max": 102.0,
+   "gmp_sources": 7,
+   "confidence": "medium",
+   "score": 65,
+   "est_listing_gain_pct": 23.65,
+   "subscription": null
+  },
+  {
+   "name": "Sillverton Industries",
+   "slug": "sillverton-industries",
+   "url": "https://gmptoday.in/ipo/sillverton-industries/",
+   "type": "Mainboard",
+   "status": "Open",
+   "bidding": "16\u201318 Dec",
+   "open_date": "2026-12-16",
+   "close_date": "2026-12-18",
+   "allotment_date": "21 Dec",
+   "listing_date": null,
+   "price_band": 72.0,
+   "lot_size": 208,
+   "min_investment": 14976.0,
+   "issue_size": "\u20b9425.00 Cr",
+   "gmp_median": 9.5,
+   "gmp_min": 7.0,
+   "gmp_max": 10.0,
+   "gmp_sources": 9,
+   "confidence": "high",
+   "score": 72,
+   "est_listing_gain_pct": 13.19,
+   "subscription": 0.0
+  }
+ ]
+}

@@ -1,22 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T08:16:33+05:30",
+  "generatedAt": "2026-12-17T13:01:29+05:30",
   "ipos": [
     {
       "id": "anjali-labtech",
       "name": "Anjali Labtech",
       "priceMax": 539.0,
-      "segment": "Mainboard",
-      "status": "Upcoming",
-      "confidence": "low",
-      "subscription": {},
-      "trackers": [],
-      "history": []
-    },
-    {
-      "id": "carlsberg-india",
-      "name": "Carlsberg India",
-      "priceMax": 425.0,
       "segment": "Mainboard",
       "status": "Upcoming",
       "confidence": "medium",
@@ -25,19 +14,30 @@
       "history": []
     },
     {
-      "id": "sillverton-industries",
-      "name": "Sillverton Industries",
-      "priceMax": 72.0,
-      "lotSize": 208,
-      "minInvestment": 14976.0,
-      "overallSubscription": 0.0,
+      "id": "carlsberg-india",
+      "name": "Carlsberg India",
+      "priceMax": 425.0,
+      "lotSize": 35,
+      "minInvestment": 14875.0,
+      "overallSubscription": 0.37,
       "segment": "Mainboard",
       "status": "Open",
       "confidence": "high",
       "subscription": {},
       "trackers": [],
       "history": []
+    },
+    {
+      "id": "sagar-defence-engineering",
+      "name": "Sagar Defence Engineering",
+      "priceMax": 98.0,
+      "segment": "Mainboard",
+      "status": "Upcoming",
+      "confidence": "low",
+      "subscription": {},
+      "trackers": [],
+      "history": []
     }
   ],
-  "contentHash": "eedd9421ba64c9469f37707075e76a75863e9ccca3f15dfda98e6756b4224a8f"
+  "contentHash": "9c49fc7a31ba85623c8642e2d55d0f03564773bb6a860509371dd060b4b886c8"
 }

@@ -1,13 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:01:22+05:30",
+  "generatedAt": "2026-12-18T13:00:23+05:30",
   "ipos": [
     {
       "id": "anjali-labtech",
       "name": "Anjali Labtech",
       "priceMax": 539.0,
+      "lotSize": 27,
+      "minInvestment": 14553.0,
+      "overallSubscription": 1.49,
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "subscription": {},
       "trackers": [],
       "history": []
@@ -18,7 +21,7 @@
       "priceMax": 425.0,
       "lotSize": 35,
       "minInvestment": 14875.0,
-      "overallSubscription": 0.8,
+      "overallSubscription": 1.51,
       "segment": "Mainboard",
       "status": "Open",
       "subscription": {},
@@ -36,5 +39,5 @@
       "history": []
     }
   ],
-  "contentHash": "d0618d434e51574e6afc9c999434464fee7f205f003800b9b58ca3b630e3e68e"
+  "contentHash": "a4127f4ecf325435d3e737c1e4362f4c46193b079b198a4ba6223cfcd8d79446"
 }

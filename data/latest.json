@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T20:00:46+05:30",
+  "generatedAt": "2026-12-22T14:02:29+05:30",
   "ipos": [
     {
       "id": "anjali-labtech",
@@ -8,7 +8,7 @@
       "priceMax": 539.0,
       "lotSize": 27,
       "minInvestment": 14553.0,
-      "overallSubscription": 15.92,
+      "overallSubscription": 40.49,
       "segment": "Mainboard",
       "status": "Open",
       "subscription": {},
@@ -21,7 +21,7 @@
       "priceMax": 108.0,
       "lotSize": 1200,
       "minInvestment": 259200.0,
-      "overallSubscription": 0.43,
+      "overallSubscription": 0.77,
       "segment": "SME",
       "status": "Open",
       "subscription": {},
@@ -30,14 +30,17 @@
     },
     {
       "id": "supreet-chemicals-ltd",
-      "name": "Supreet Chemicals",
+      "name": "Supreet Chemicals Limited",
       "priceMax": 142.0,
+      "lotSize": 105,
+      "minInvestment": 14910.0,
+      "overallSubscription": 0.82,
       "segment": "Mainboard",
-      "status": "Upcoming",
+      "status": "Open",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "a9fe50a40ed79a75dbf5d7a773a9d7c1046c58d1e91c6db9d93388cfdc34301f"
+  "contentHash": "f89e24433a1a9cb89c2fe59927f575911a472c8da937748e5ef0ac0a70e2f1a1"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T14:00:32+05:30",
+  "generatedAt": "2026-12-23T21:59:51+05:30",
   "ipos": [
     {
       "id": "conceptia-technologies",
@@ -15,31 +15,30 @@
       "history": []
     },
     {
-      "id": "ecofuel-systems-india-ltd",
-      "name": "Eco Fuel Systems (India)",
-      "priceMax": 108.0,
-      "lotSize": 1200,
-      "minInvestment": 259200.0,
-      "overallSubscription": 2.34,
-      "segment": "SME",
+      "id": "supreet-chemicals-ltd",
+      "name": "Supreet Chemicals",
+      "priceMax": 142.0,
+      "lotSize": 105,
+      "minInvestment": 14910.0,
+      "overallSubscription": 2.44,
+      "segment": "Mainboard",
       "status": "Open",
       "subscription": {},
       "trackers": [],
       "history": []
     },
     {
-      "id": "supreet-chemicals-ltd",
-      "name": "Supreet Chemicals",
-      "priceMax": 142.0,
-      "lotSize": 105,
-      "minInvestment": 14910.0,
-      "overallSubscription": 1.66,
+      "id": "transline-technologies",
+      "name": "Transline Technologies",
+      "priceMax": 265.0,
+      "lotSize": 56,
+      "minInvestment": 14840.0,
       "segment": "Mainboard",
-      "status": "Open",
+      "status": "Upcoming",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "f721ec9ff4084f7ee1ff8b78bfe2b93eb39088d0419897fd192aec6a0c5509e1"
+  "contentHash": "abb5629950996c7bd005b6311bfae51cbb7ebe6e44a0fd42307a5ad221e233af"
 }

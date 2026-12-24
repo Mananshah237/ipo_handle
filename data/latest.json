@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T14:00:54+05:30",
+  "generatedAt": "2026-12-24T20:00:53+05:30",
   "ipos": [
     {
       "id": "conceptia-technologies",
@@ -10,19 +10,6 @@
       "minInvestment": 259200.0,
       "segment": "SME",
       "status": "Upcoming",
-      "subscription": {},
-      "trackers": [],
-      "history": []
-    },
-    {
-      "id": "supreet-chemicals-ltd",
-      "name": "Supreet Chemicals",
-      "priceMax": 142.0,
-      "lotSize": 105,
-      "minInvestment": 14910.0,
-      "overallSubscription": 14.22,
-      "segment": "Mainboard",
-      "status": "Open",
       "subscription": {},
       "trackers": [],
       "history": []
@@ -38,7 +25,19 @@
       "subscription": {},
       "trackers": [],
       "history": []
+    },
+    {
+      "id": "utazzo-services",
+      "name": "Utazzo Services",
+      "priceMax": 63.0,
+      "lotSize": 2000,
+      "minInvestment": 252000.0,
+      "segment": "SME",
+      "status": "Upcoming",
+      "subscription": {},
+      "trackers": [],
+      "history": []
     }
   ],
-  "contentHash": "41e2b2752e65d2579085970f21fdf76e3d01f5112b4b8e1d48d3d13b9e3966b0"
+  "contentHash": "c5da4511fcde5daa9d35da178a4a1a79264ad199f57085cb917a7671107743b9"
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T20:00:53+05:30",
+  "generatedAt": "2026-12-25T14:00:34+05:30",
   "ipos": [
     {
       "id": "conceptia-technologies",
@@ -9,6 +9,18 @@
       "lotSize": 1600,
       "minInvestment": 259200.0,
       "segment": "SME",
+      "status": "Upcoming",
+      "subscription": {},
+      "trackers": [],
+      "history": []
+    },
+    {
+      "id": "oswal-cables-limited",
+      "name": "Oswal Cables",
+      "priceMax": 106.0,
+      "lotSize": 141,
+      "minInvestment": 14946.0,
+      "segment": "Mainboard",
       "status": "Upcoming",
       "subscription": {},
       "trackers": [],
@@ -25,19 +37,7 @@
       "subscription": {},
       "trackers": [],
       "history": []
-    },
-    {
-      "id": "utazzo-services",
-      "name": "Utazzo Services",
-      "priceMax": 63.0,
-      "lotSize": 2000,
-      "minInvestment": 252000.0,
-      "segment": "SME",
-      "status": "Upcoming",
-      "subscription": {},
-      "trackers": [],
-      "history": []
     }
   ],
-  "contentHash": "c5da4511fcde5daa9d35da178a4a1a79264ad199f57085cb917a7671107743b9"
+  "contentHash": "74176824eb3224c60e5c6f40e8ed29592a70a64be7c5951577bbc126bb048e68"
 }

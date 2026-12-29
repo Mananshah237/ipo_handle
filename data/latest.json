@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T15:00:27+05:30",
+  "generatedAt": "2026-12-29T20:00:37+05:30",
   "ipos": [
     {
       "id": "conceptia-technologies",
@@ -8,7 +8,7 @@
       "priceMax": 81.0,
       "lotSize": 1600,
       "minInvestment": 259200.0,
-      "overallSubscription": 141.26,
+      "overallSubscription": 180.66,
       "segment": "SME",
       "status": "Open",
       "subscription": {},
@@ -21,7 +21,7 @@
       "priceMax": 106.0,
       "lotSize": 141,
       "minInvestment": 14946.0,
-      "overallSubscription": 1.08,
+      "overallSubscription": 1.35,
       "segment": "Mainboard",
       "status": "Open",
       "subscription": {},
@@ -34,7 +34,7 @@
       "priceMax": 265.0,
       "lotSize": 56,
       "minInvestment": 14840.0,
-      "overallSubscription": 2.87,
+      "overallSubscription": 3.3,
       "segment": "Mainboard",
       "status": "Open",
       "subscription": {},
@@ -42,5 +42,5 @@
       "history": []
     }
   ],
-  "contentHash": "b2e061c037dbae5d32594c80b22ccca978e362163633b4a8de0a6a99665daa86"
+  "contentHash": "025da729f8675a2d8f2772ab7cddc807cf65d72f64e10f3e5164edebc9c99944"
 }

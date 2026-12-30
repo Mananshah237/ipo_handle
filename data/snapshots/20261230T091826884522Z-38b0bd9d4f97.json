@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-30T14:00:24+05:30",
+ "updated_at": "2026-12-30T14:00:24+05:30",
+ "source": "https://gmptoday.in",
+ "docs": "https://gmptoday.in/api/",
+ "license": "CC-BY-4.0",
+ "attribution": "Data from gmptoday.in (https://gmptoday.in)",
+ "sample": true,
+ "n_ipos_in_sample": 3,
+ "n_ipos_tracked": 8,
+ "full_data": "https://gmptoday.in",
+ "trackers": [
+  {
+   "key": "ipoindex",
+   "name": "IPO Index",
+   "url": "https://ipoindex.in/",
+   "responded": true
+  },
+  {
+   "key": "ipomarket",
+   "name": "IPO Market",
+   "url": "https://www.ipomarket.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipo360",
+   "name": "IPO 360",
+   "url": "https://www.ipo360.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipowiz",
+   "name": "IPOwiz",
+   "url": "https://www.ipowiz.in/ipo-grey-market-premium-live-ipo-gmp",
+   "responded": true
+  },
+  {
+   "key": "ipoguide",
+   "name": "IPO Guide",
+   "url": "https://ipoguide.in/gmp.php",
+   "responded": true
+  }
+ ],
+ "ipos": [
+  {
+   "name": "Conceptia Technologies",
+   "slug": "conceptia-technologies",
+   "url": "https://gmptoday.in/ipo/conceptia-technologies/",
+   "type": "SME",
+   "status": "Open",
+   "bidding": "28\u201330 Dec",
+   "open_date": "2026-12-28",
+   "close_date": "2026-12-30",
+   "allotment_date": "31 Dec",
+   "listing_date": "4 Jan",
+   "price_band": 81.0,
+   "lot_size": 1600,
+   "min_investment": 259200.0,
+   "issue_size": "\u20b921.07 Cr",
+   "gmp_median": 45.0,
+   "gmp_min": 20.0,
+   "gmp_max": 45.0,
+   "gmp_sources": 5,
+   "est_listing_gain_pct": 55.6,
+   "subscription": 597.02
+  },
+  {
+   "name": "Oswal Cables",
+   "slug": "oswal-cables-limited",
+   "url": "https://gmptoday.in/ipo/oswal-cables-limited/",
+   "type": "Mainboard",
+   "status": "Open",
+   "bidding": "28\u201330 Dec",
+   "open_date": "2026-12-28",
+   "close_date": "2026-12-30",
+   "allotment_date": "31 Dec",
+   "listing_date": "4 Jan",
+   "price_band": 106.0,
+   "lot_size": 141,
+   "min_investment": 14946.0,
+   "issue_size": "\u20b9435 Cr",
+   "gmp_median": 2.0,
+   "gmp_min": 0.0,
+   "gmp_max": 2.0,
+   "gmp_sources": 5,
+   "est_listing_gain_pct": 1.9,
+   "subscription": 3.21
+  },
+  {
+   "name": "Transline Technologies",
+   "slug": "transline-technologies",
+   "url": "https://gmptoday.in/ipo/transline-technologies/",
+   "type": "Mainboard",
+   "status": "Open",
+   "bidding": "28\u201330 Dec",
+   "open_date": "2026-12-28",
+   "close_date": "2026-12-30",
+   "allotment_date": "31 Dec",
+   "listing_date": "4 Jan",
+   "price_band": 265.0,
+   "lot_size": 56,
+   "min_investment": 14840.0,
+   "issue_size": "\u20b9429.07 Cr",
+   "gmp_median": 3.0,
+   "gmp_min": 2.75,
+   "gmp_max": 18.0,
+   "gmp_sources": 5,
+   "est_listing_gain_pct": 1.1,
+   "subscription": 7.12
+  }
+ ]
+}

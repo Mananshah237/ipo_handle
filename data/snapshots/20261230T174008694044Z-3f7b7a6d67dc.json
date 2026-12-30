@@ -1,0 +1,112 @@
+{
+ "generated_at": "2026-12-30T18:00:24+05:30",
+ "updated_at": "2026-12-30T18:00:24+05:30",
+ "source": "https://gmptoday.in",
+ "docs": "https://gmptoday.in/api/",
+ "license": "CC-BY-4.0",
+ "attribution": "Data from gmptoday.in (https://gmptoday.in)",
+ "sample": true,
+ "n_ipos_in_sample": 3,
+ "n_ipos_tracked": 8,
+ "full_data": "https://gmptoday.in",
+ "trackers": [
+  {
+   "key": "ipoindex",
+   "name": "IPO Index",
+   "url": "https://ipoindex.in/",
+   "responded": true
+  },
+  {
+   "key": "ipomarket",
+   "name": "IPO Market",
+   "url": "https://www.ipomarket.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipo360",
+   "name": "IPO 360",
+   "url": "https://www.ipo360.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipowiz",
+   "name": "IPOwiz",
+   "url": "https://www.ipowiz.in/ipo-grey-market-premium-live-ipo-gmp",
+   "responded": true
+  },
+  {
+   "key": "ipoguide",
+   "name": "IPO Guide",
+   "url": "https://ipoguide.in/gmp.php",
+   "responded": false
+  }
+ ],
+ "ipos": [
+  {
+   "name": "Conceptia Technologies",
+   "slug": "conceptia-technologies",
+   "url": "https://gmptoday.in/ipo/conceptia-technologies/",
+   "type": "SME",
+   "status": "Closed",
+   "bidding": "28\u201330 Dec",
+   "open_date": "2026-12-28",
+   "close_date": "2026-12-30",
+   "allotment_date": "31 Dec",
+   "listing_date": "4 Jan",
+   "price_band": 81.0,
+   "lot_size": 1600,
+   "min_investment": 259200.0,
+   "issue_size": "\u20b921.07 Cr",
+   "gmp_median": 45.0,
+   "gmp_min": 20.0,
+   "gmp_max": 45.0,
+   "gmp_sources": 4,
+   "est_listing_gain_pct": 55.6,
+   "subscription": 1037.31
+  },
+  {
+   "name": "Supreet Chemicals",
+   "slug": "supreet-chemicals-ltd",
+   "url": "https://gmptoday.in/ipo/supreet-chemicals-ltd/",
+   "type": "Mainboard",
+   "status": "Closed",
+   "bidding": "22\u201324 Dec",
+   "open_date": "2026-12-22",
+   "close_date": "2026-12-24",
+   "allotment_date": "28 Dec",
+   "listing_date": null,
+   "price_band": 142.0,
+   "lot_size": 105,
+   "min_investment": 14910.0,
+   "issue_size": "\u20b9400 Cr",
+   "gmp_median": 11.0,
+   "gmp_min": 11.0,
+   "gmp_max": 11.0,
+   "gmp_sources": 1,
+   "est_listing_gain_pct": 7.7,
+   "subscription": 42.69
+  },
+  {
+   "name": "Krishna Buildspace",
+   "slug": "krishna-buildspace-ltd",
+   "url": "https://gmptoday.in/ipo/krishna-buildspace-ltd/",
+   "type": "Mainboard",
+   "status": "Closed",
+   "bidding": "22\u201324 Dec",
+   "open_date": "2026-12-22",
+   "close_date": "2026-12-24",
+   "allotment_date": "28 Dec",
+   "listing_date": null,
+   "price_band": 136.0,
+   "lot_size": 110,
+   "min_investment": 14960.0,
+   "issue_size": "\u20b9134.64 Cr",
+   "gmp_median": 3.0,
+   "gmp_min": 3.0,
+   "gmp_max": 3.0,
+   "gmp_sources": 1,
+   "est_listing_gain_pct": 2.2,
+   "subscription": 6.52
+  }
+ ]
+}

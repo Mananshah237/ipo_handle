@@ -1,46 +1,19 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T18:00:24+05:30",
+  "generatedAt": "2026-12-31T14:00:21+05:30",
   "ipos": [
     {
-      "id": "conceptia-technologies",
-      "name": "Conceptia Technologies",
-      "priceMax": 81.0,
-      "lotSize": 1600,
-      "minInvestment": 259200.0,
-      "overallSubscription": 1037.31,
+      "id": "nexa-defence-i",
+      "name": "Nexa Defence (I)",
+      "priceMax": 125.0,
+      "lotSize": 1000,
+      "minInvestment": 250000.0,
       "segment": "SME",
-      "status": "Closed",
-      "subscription": {},
-      "trackers": [],
-      "history": []
-    },
-    {
-      "id": "krishna-buildspace-ltd",
-      "name": "Krishna Buildspace",
-      "priceMax": 136.0,
-      "lotSize": 110,
-      "minInvestment": 14960.0,
-      "overallSubscription": 6.52,
-      "segment": "Mainboard",
-      "status": "Closed",
-      "subscription": {},
-      "trackers": [],
-      "history": []
-    },
-    {
-      "id": "supreet-chemicals-ltd",
-      "name": "Supreet Chemicals",
-      "priceMax": 142.0,
-      "lotSize": 105,
-      "minInvestment": 14910.0,
-      "overallSubscription": 42.69,
-      "segment": "Mainboard",
-      "status": "Closed",
+      "status": "Upcoming",
       "subscription": {},
       "trackers": [],
       "history": []
     }
   ],
-  "contentHash": "3f7b7a6d67dcb2f615b36b1f415d12a11eb44ce85bc3b8e01554cb2af513888f"
+  "contentHash": "83d582c1b6a139558b89ef66d39f9d4fdefe68e1d5a47466034fbd965dd8e974"
 }

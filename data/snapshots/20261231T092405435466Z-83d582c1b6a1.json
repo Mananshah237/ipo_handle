@@ -1,0 +1,68 @@
+{
+ "generated_at": "2026-12-31T14:00:21+05:30",
+ "updated_at": "2026-12-31T14:00:21+05:30",
+ "source": "https://gmptoday.in",
+ "docs": "https://gmptoday.in/api/",
+ "license": "CC-BY-4.0",
+ "attribution": "Data from gmptoday.in (https://gmptoday.in)",
+ "sample": true,
+ "n_ipos_in_sample": 1,
+ "n_ipos_tracked": 5,
+ "full_data": "https://gmptoday.in",
+ "trackers": [
+  {
+   "key": "ipoindex",
+   "name": "IPO Index",
+   "url": "https://ipoindex.in/",
+   "responded": true
+  },
+  {
+   "key": "ipomarket",
+   "name": "IPO Market",
+   "url": "https://www.ipomarket.in/gmp",
+   "responded": false
+  },
+  {
+   "key": "ipo360",
+   "name": "IPO 360",
+   "url": "https://www.ipo360.in/gmp",
+   "responded": true
+  },
+  {
+   "key": "ipowiz",
+   "name": "IPOwiz",
+   "url": "https://www.ipowiz.in/ipo-grey-market-premium-live-ipo-gmp",
+   "responded": true
+  },
+  {
+   "key": "ipoguide",
+   "name": "IPO Guide",
+   "url": "https://ipoguide.in/gmp.php",
+   "responded": false
+  }
+ ],
+ "ipos": [
+  {
+   "name": "Nexa Defence (I)",
+   "slug": "nexa-defence-i",
+   "url": "https://gmptoday.in/ipo/nexa-defence-i/",
+   "type": "SME",
+   "status": "Upcoming",
+   "bidding": null,
+   "open_date": null,
+   "close_date": null,
+   "allotment_date": null,
+   "listing_date": null,
+   "price_band": 125.0,
+   "lot_size": 1000,
+   "min_investment": 250000.0,
+   "issue_size": "\u20b942.05 Cr",
+   "gmp_median": 0.0,
+   "gmp_min": 0.0,
+   "gmp_max": 0.0,
+   "gmp_sources": 2,
+   "gmp_pct_of_price": null,
+   "subscription": null
+  }
+ ]
+}
